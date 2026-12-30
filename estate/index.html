@@ -37,12 +37,12 @@
       </div>
     </div>
     <div class="sun">
+      <p class="dnAsk">ลากดูบ้านตอนกลางวัน–กลางคืน</p>
       <p class="sunRead" aria-live="polite"><b id="clock">16:30</b> <span id="sunLine"></span></p>
-      <label class="rule">
-        <span class="sr">เวลาของวัน</span>
-        <input id="time" type="range" min="360" max="1320" step="5" value="990">
-        <span class="hours" aria-hidden="true"><i style="--h:0">06</i><i style="--h:3">09</i><i style="--h:6">12</i><i style="--h:9">15</i><i style="--h:12">18</i><i style="--h:16">22</i></span>
-      </label>
+      <div class="dn">
+        <input id="time" type="range" min="360" max="1320" step="5" value="990" aria-label="ปรับเวลาของบ้าน จากเช้าถึงกลางคืน">
+        <div class="dnMarks" role="group" aria-label="เลือกช่วงเวลา"><button type="button" data-t="435" style="--p:0.0781">เช้า</button><button type="button" data-t="720" style="--p:0.375">เที่ยง</button><button type="button" data-t="1035" style="--p:0.7031">เย็น</button><button type="button" data-t="1200" style="--p:0.875">ค่ำ</button></div>
+      </div>
       <p class="fiction">โครงการสมมติ งานตัวอย่าง · ภาพจากโมเดล 3D ในเว็บนี้ ไม่ใช่ภาพถ่าย</p>
     </div>
   </section>
@@ -60,11 +60,10 @@
       <svg id="secSvg" role="img" aria-label="ภาพตัดบ้านสองชั้น แสดงเส้นแดดลอดใต้ชายคาตามเวลาที่เลือก"></svg>
       <figcaption>
         <p class="secRead" id="secRead" aria-live="polite"></p>
-        <label class="rule secRule">
-          <span class="sr">เวลาในภาพตัดบ้าน</span>
-          <input id="secTime" type="range" min="360" max="1320" step="5" value="990">
-          <span class="hours" aria-hidden="true"><i style="--h:0">06</i><i style="--h:3">09</i><i style="--h:6">12</i><i style="--h:9">15</i><i style="--h:12">18</i><i style="--h:16">22</i></span>
-        </label>
+        <div class="dn dnInk">
+          <input id="secTime" type="range" min="360" max="1320" step="5" value="990" aria-label="ปรับเวลาของบ้าน จากเช้าถึงกลางคืน">
+          <div class="dnMarks" role="group" aria-label="เลือกช่วงเวลา"><button type="button" data-t="435" style="--p:0.0781">เช้า</button><button type="button" data-t="720" style="--p:0.375">เที่ยง</button><button type="button" data-t="1035" style="--p:0.7031">เย็น</button><button type="button" data-t="1200" style="--p:0.875">ค่ำ</button></div>
+        </div>
         <p class="secFoot">ลากเวลาดูได้ เส้นแดดคำนวณจากความสูงและความยื่นจริงของบ้านหลังนี้ ตามทางเดินแดดแบบจำลอง ไม่ใช่ผลวัดจากที่ดินจริง</p>
       </figcaption>
     </figure>
@@ -191,7 +190,7 @@
     <nav class="wStops" id="wStops" aria-label="ไปยังห้อง"></nav>
     <div class="wSide">
       <button type="button" class="wFloorBtn" id="wFloorBtn">ขึ้นชั้นบน</button>
-      <label class="wTime"><span class="wClock" id="wClock">16:30</span><span class="sr">เวลาของวัน</span><input id="wTime" type="range" min="360" max="1320" step="5" value="990"></label>
+      <div class="wTime"><p class="dnAsk">กลางวัน–กลางคืน <span class="wClock" id="wClock">16:30</span></p><div class="dn"><input id="wTime" type="range" min="360" max="1320" step="5" value="990" aria-label="ปรับเวลาของบ้าน จากเช้าถึงกลางคืน"><div class="dnMarks" role="group" aria-label="เลือกช่วงเวลา"><button type="button" data-t="435" style="--p:0.0781">เช้า</button><button type="button" data-t="720" style="--p:0.375">เที่ยง</button><button type="button" data-t="1035" style="--p:0.7031">เย็น</button><button type="button" data-t="1200" style="--p:0.875">ค่ำ</button></div></div></div>
       <svg id="wMap" class="wMap" viewBox="-20 -20 880 420" role="img" aria-label="แผนผังชั้นนี้ จุดคือที่ที่ยืนอยู่"></svg>
     </div>
   </div>
